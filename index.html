@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TryXeo Core // Asymmetric Market Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="terminal-container">
+        <header class="terminal-header">
+            <div class="status-badge">
+                <span class="pulse-dot"></span>
+                <span class="status-text">TRYXEO v2.0 // LIVE ENGINE CORE</span>
+            </div>
+            <div class="system-time">SYS_STATUS: ACTIVE [2026]</div>
+        </header>
+
+        <main class="workspace">
+            <div class="input-panel">
+                <h1 class="glitch-title">TryXeo Engine</h1>
+                <p class="subtitle">Enter target industry or business niche to intercept hidden, highly-profitable long-tail keywords instantly.</p>
+                
+                <div class="input-wrapper">
+                    <input type="text" id="nicheInput" placeholder="e.g., automated trading bots, organic skincare, remote software kits..." autocomplete="off">
+                    <button id="scanBtn" onclick="triggerMarketScan()">
+                        <span class="btn-text">Scan Market</span>
+                        <span class="btn-scan-line"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="output-panel">
+                <div class="panel-header">
+                    <span class="panel-title">> TERMINAL_OUTPUT</span>
+                    <span class="clear-btn" onclick="clearTerminal()">Reset</span>
+                </div>
+                <div id="outputDisplay" class="output-screen">
+                    <div class="placeholder-text">// System idling... Input target market parameters and initiate scan sequence.</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

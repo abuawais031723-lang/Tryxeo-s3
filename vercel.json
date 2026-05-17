@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "main.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/api/scan", "dest": "main.py" },
+    { "src": "/(.*)", "dest": "$1" }
+  ]
+}
